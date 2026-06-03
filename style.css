@@ -1,0 +1,458 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#081b29;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#001f2f;
+    padding:20px;
+    z-index:100;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#00ffff;
+}
+
+/* Home */
+
+#home{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.home-content h3{
+    font-size:30px;
+}
+
+.home-content p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* Animasi Nama */
+
+.typing{
+    display:inline-block;
+    overflow:hidden;
+    white-space:nowrap;
+    border-right:3px solid #00ffff;
+
+    color:#00ffff;
+    font-size:60px;
+    font-weight:bold;
+
+    animation:
+    ketik 5s steps(18) infinite,
+    kedip .8s infinite;
+}
+
+@keyframes ketik{
+
+    0%{
+        width:0;
+    }
+
+    50%{
+        width:18ch;
+    }
+
+    100%{
+        width:0;
+    }
+}
+
+@keyframes kedip{
+
+    50%{
+        border-color:transparent;
+    }
+}
+
+/* Section lain */
+
+section{
+    min-height:100vh;
+    padding-top:100px;
+}
+
+#about,
+#portfolio{
+    background:#112e42;
+}
+
+#about h1,
+#skills h1,
+#portfolio h1,
+#contact h1{
+    text-align:center;
+    font-size:50px;
+    padding-top:150px;
+}
+
+#about{
+    background:#112e42;
+    color:white;
+    text-align:center;
+    padding:100px;
+}
+
+#about h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+#about p{
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+    line-height:1.8;
+}
+
+#skills{
+    background:#081b29;
+    color:white;
+    text-align:center;
+    padding:100px 50px;
+}
+
+#skills h1{
+    font-size:50px;
+    margin-bottom:50px;
+}
+
+#skills span{
+    color:#00ffff;
+}
+
+.skill-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.skill-box{
+    width:300px;
+    background:#112e42;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 20px #00ffff33;
+    transition:0.3s;
+}
+
+.skill-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00ffff;
+}
+
+.skill-box h2{
+    color:#00ffff;
+    margin-bottom:15px;
+}
+
+.skill-box p{
+    line-height:1.7;
+}
+
+.skill-box{
+    width:300px;
+    transition:0.5s ease;
+    cursor:pointer;
+}
+
+.skill-box.active{
+    transform:scale(1.15);
+    box-shadow:0 0 35px #00ffff;
+    border:2px solid #00ffff;
+}
+
+.skill-box{
+    cursor:pointer;
+    transition:0.5s ease;
+}
+
+.skill-box.active{
+    transform:scale(1.15);
+    box-shadow:0 0 35px #00ffff;
+    border:2px solid #00ffff;
+    z-index:10;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#001f2f;
+    padding:20px 10%;
+    z-index:100;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    justify-content:flex-end;
+    gap:30px;
+    list-style:none;
+}
+
+#home{
+    min-height:100vh;
+    background:#081b29;
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding-top:100px;
+}
+
+.home-content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.profile-img{
+    width:230px;
+    height:230px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #00ffff;
+    box-shadow:0 0 25px #00ffff;
+    margin-bottom:25px;
+}
+
+.social-media{
+    margin-top:25px;
+    display:flex;
+    gap:20px;
+}
+
+.social-media a{
+    color:#00ffff;
+    text-decoration:none;
+    border:2px solid #00ffff;
+    padding:10px 18px;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+.social-media a:hover{
+    background:#00c8ff;
+    color:#081b29;
+    box-shadow:0 0 20px #00eaff;
+}
+
+.social-media{
+    margin-top:25px;
+    display:flex;
+    gap:20px;
+}
+
+.social-media a{
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:30px;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+/* Instagram */
+
+.instagram{
+    border:3px solid white;
+    color:#833AB4;
+    background:transparent;
+}
+
+.instagram:hover{
+    background:#833AB4;
+    color:white;
+    border:3px solid white;
+    box-shadow:0 0 25px #c86cff;
+}
+
+/* WhatsApp */
+
+.whatsapp{
+    border:3px solid white;
+    color:#25D366;
+    background:transparent;
+}
+
+.whatsapp:hover{
+    background:#25D366;
+    color:white;
+    border:3px solid white;
+    box-shadow:0 0 25px #25D366;
+}
+
+/* TikTok */
+
+.tiktok{
+    border:3px solid white;
+    color:white;
+    background:transparent;
+}
+
+.tiktok:hover{
+    background:black;
+    color:white;
+    border:3px solid white;
+    box-shadow:0 0 25px white;
+}
+
+.social-media a{
+    background: transparent !important;
+    border: 3px solid white !important;
+    color: white;
+    box-shadow: none;
+}
+
+/* Instagram */
+.social-media .instagram{
+    color: white;
+}
+
+.social-media .instagram:hover{
+    background: transparent !important;
+    border-color: white !important;
+    color: white;
+    box-shadow: 0 0 25px #833AB4, 0 0 45px #833AB4;
+}
+
+/* WhatsApp */
+.social-media .whatsapp:hover{
+    background: transparent !important;
+    border-color: white !important;
+    color: white;
+    box-shadow: 0 0 25px #25D366, 0 0 45px #25D366;
+}
+
+/* TikTok */
+.social-media .tiktok:hover{
+    background: transparent !important;
+    border-color: white !important;
+    color: white;
+    box-shadow: 0 0 25px white, 0 0 45px white;
+}
+
+.social-media .instagram{
+    color: #c86cff;
+}
+
+.social-media .whatsapp{
+    color: #25D366;
+}
+
+.social-media .tiktok{
+    color: white;
+}
+
+.profile-img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+
+    border:4px solid white;
+
+    box-shadow:
+    0 0 20px white,
+    0 0 40px #00ffff;
+
+    margin-bottom:20px;
+}
+
+.age-box{
+    width:200px;
+    margin:auto;
+    padding:20px;
+    border:3px solid white;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 20px #00ffff;
+}
+
+.age-box h2{
+    font-size:60px;
+    color:#00ffff;
+}
+
+#age{
+    background:#112e42;
+    color:white;
+    text-align:center;
+    padding:100px;
+}
+
+.age-box{
+    width:220px;
+    margin:40px auto;
+    padding:25px;
+    border:3px solid white;
+    border-radius:20px;
+    box-shadow:0 0 25px white;
+}
+
+.age-box h2{
+    font-size:70px;
+}
+
+#social{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.social-links{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:40px;
+    flex-wrap:wrap;
+}
